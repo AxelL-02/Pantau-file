@@ -85,8 +85,8 @@ node cek.js check
 | File | Status yang diharapkan |
 | --- | --- |
 | `diary.txt` | `DIUBAH` |
-| `uji-baru.txt` | `DITAMBAH` |
-| `uji-hapus.txt` | `DIHAPUS` |
+| `diary-baru.txt` | `DITAMBAH` |
+| `lost-diary.txt` | `DIHAPUS` |
 
 #### Pemulihan manual (kontrol)
 

@@ -43,16 +43,16 @@ if (process.argv[2] === 'init') { // penetapan baseline
   // Periksa file yang ada di akhir
   for (const file in akhir) {
     if (!awal[file]) { 
-      catat(`${file} | DITAMBAH | waktu file ${wkt(akhir[file].waktu)}`); isChange = true; // file baru
+      catat(`${file} | DITAMBAH | waktu file ${wkt(akhir[file].waktu * 1000)}`); isChange = true; // file baru
     } else if (awal[file].hash !== akhir[file].hash) { 
-      catat(`${file} | DIUBAH | waktu file ${wkt(akhir[file].waktu)}`); isChange = true; // file diubah
+      catat(`${file} | DIUBAH | waktu file ${wkt(akhir[file].waktu * 1000)}`); isChange = true; // file diubah
     }
   }
 
   // Periksa file yang ada di awal
   for (const file in awal) {
     if (!akhir[file]) { 
-      catat(`${file} | DIHAPUS`); isChange = true; // file dihapus
+      catat(`${file} | DIHAPUS | waktu file ${wkt(awal[file].waktu * 1000)}`); isChange = true; // file dihapus
     }
   }
   if (!isChange) catat('AMAN'); // tidak ada perubahan
