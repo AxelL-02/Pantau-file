@@ -1,6 +1,7 @@
 # Program Sederhana Final Project Keamanan Sistem Informasi
 
 Topik 8: Pemeriksaan Perubahan File
+Lingkungan pengujian: Lokal
 
 Program ini memeriksa perubahan file di folder `catatan/` dengan dua metode, yaitu perbandingan waktu modifikasi dan perbandingan hash SHA-256 dari isi file.
 
